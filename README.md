@@ -2,174 +2,71 @@
 
 [![CI](https://github.com/0xChrisSKR/0xChrisSKR/actions/workflows/ci.yml/badge.svg)](https://github.com/0xChrisSKR/0xChrisSKR/actions/workflows/ci.yml)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Chris%20Chuang-0f172a?style=flat-square)](https://github.com/0xChrisSKR)
-![Focus](https://img.shields.io/badge/Focus-AI%20Platform%20%7C%20Infrastructure-2563eb?style=flat-square)
-![Claims](https://img.shields.io/badge/Claims-Verifiable%20Only-16a34a?style=flat-square)
+**AI Platform & Product Engineer | Systems Integration | Hybrid Infrastructure**
 
-**AI Systems Engineer / AI Platform Builder**
+I turn operational problems into products and systems that can be tested, operated, and explained. My work spans AI workspaces, full-stack applications, guarded delivery, Linux infrastructure, private RPC systems, local LLMs, and artifact verification.
 
-Chat-first Agent OS | OSS Kernel Composition | Distributed Runtime Integration | Embodied AI Research
+In my current role, I lead enterprise digital-product and process-transformation work from requirements and product scope through testing, deployment, and maintenance. Independently, I build the projects below to deepen the same craft at platform and infrastructure level.
 
-I learn by turning ideas into running systems. My work started from business-side digital transformation, then moved into Web3 products, infrastructure experiments, verification, and AI workflow platforms.
+My working model is **owner-led, AI-assisted**. AI coding agents accelerate research and implementation; I remain responsible for product direction, architecture, security boundaries, review, testing, and release decisions.
 
-Current focus:
+## Selected Work
 
-- TRACE as a chat-first AI Agent Operating System
-- OSS kernel composition for agent workflows
-- Distributed runtime integration, described only through public-safe architecture
-- GO2 Robotics research direction
-- UAV / Edge AI learning
+### [TRACE AI Platform](https://github.com/0xChrisSKR/trace-ai-platform-showcase)
+
+A persistent AI workspace for goals, capabilities, permissions, memory, review, repair, and owner-controlled delivery.
+
+- Built with Next.js, React, TypeScript, Node.js route handlers, Supabase auth, and Sentry.
+- Validated release-candidate owner routes and one complete finding-to-verification repair flow on 2026-07-24.
+- Current status: release candidate. No production users, revenue, or unsupervised production repair is claimed.
+
+### [I9 / C-Chain Hybrid Infrastructure](https://github.com/0xChrisSKR/cchain-system-showcase)
+
+A private environment where blockchain consensus, controlled RPC access, and local AI inference operate behind separate service and network boundaries.
+
+- Uses Linux, Geth Clique PoA, systemd, WireGuard, a write-rejecting private RPC gate, and Ollama.
+- The 2026-07-24 audit observed the sole signer, two synchronized upstreams, 1,000 continuous blocks, and chain progress during one bounded local-inference run.
+- Current status: private experimental infrastructure. The audit is a point-in-time result, not an uptime or scale claim.
+
+### [TRACE ProofFeed](https://github.com/TRACE-CChain-Labs/trace-prooffeed-solana-agent)
+
+A public artifact-integrity demo using canonical JSON and SHA-256 recomputation, with an optional Solana devnet reference.
+
+- Includes public health, proof, and verify APIs, plus Docker, CI, and repository safety checks.
+- [Live demo](https://trace-prooffeed.vercel.app/)
+- Built for the [Solana AI Agent Hackathon](https://colosseum.com/agent-hackathon/leaderboard); no ranking or award is claimed.
+- Current status: public demo. It verifies whether an artifact changed, not whether AI reasoning is correct.
+
+### [Immune RPC Gate](https://github.com/0xChrisSKR/immune-rpc-gate)
+
+A public-safe RPC reliability design with explicit Normal, Degraded, and OFF behavior.
+
+- Covers health checks, read-only and write-blocking boundaries, and failure-state verification.
+- Current status: architecture showcase, not a commercial service or patent claim.
+
+### [WorldPeace DAO](https://github.com/0xChrisSKR/worldpeace-dao-showcase)
+
+An earlier full-stack Web3 prototype combining wallet identity, governance, treasury, community, and Unity WebGL surfaces.
+
+- The audited showcase contains 41 pages and 6 APIs.
+- Current status: prototype. No users, TVL, deployed-contract audit, or financial-return claim.
+
+## Engineering Focus
+
+- **AI products:** AI workspaces, agent workflows, permissions, memory, review, verification
+- **Full stack:** Next.js, React, TypeScript, Node.js, REST APIs
+- **Infrastructure:** Linux, Docker, systemd, Nginx, WireGuard, SSH, RPC gateways
+- **Delivery:** GitHub Actions, Playwright, Semgrep, guarded deployment, health checks
+- **Local AI:** Ollama, local model operations, provider and service boundaries
 
 ## Background
 
-My path did not start in computer science. I studied Music at National Dong Hwa University and learned violin from childhood. After university, I returned to business operations and later worked across automotive / high-value product sales, semiconductor-related business engineering, and digital transformation.
+My route into engineering began in B2B operations and high-value product sales, then moved through semiconductor project work and enterprise digital transformation. Those roles taught me to compare records, verify operating conditions in the field, and communicate tradeoffs across business, management, and engineering teams.
 
-While working at Marketech International, I kept attending evening classes at Cheng Shiu University in Information Management, with an information-security direction. That is why I care about systems that connect real business requirements, engineering judgment, and maintainable delivery instead of only looking good in a demo.
-
-## Builder Note
-
-I prefer to learn by building. When a topic matters enough, I buy hardware, run infrastructure, document the process, and publish only what I can verify.
-
-I use AI tools heavily, but I keep public claims conservative: what is shipped, what is a prototype, what is planned, and what is only a research direction.
-
-## Current Career Direction
-
-- AI Platform Engineer
-- AI Systems Engineer
-- AI Platform Builder
-- AI Agent / LLM Application Engineer
-- Data / Backend Engineer
-- Infrastructure Engineer
-- Robotics / Edge AI Engineer
-- National research institutes
-- Overseas engineering opportunities
-
-## Journey
-
-Business operations taught me to care about the actual problem before the technology.
-
-WorldPeace DAO was my first full product experiment: a Web3 charity and governance DApp with wallet, treasury, community, and game entry points.
-
-C-Chain moved that work deeper into infrastructure: private chain planning, RPC boundaries, proof / receipt concepts, and system health.
-
-Immune RPC Gate came from a practical reliability question: what should a product do when RPC state becomes slow, inconsistent, or unsafe?
-
-TRACE ProofFeed brought the verification idea into AI: if an agent produces an artifact, people should be able to check whether that artifact changed after publication.
-
-TRACE AI Platform is where these threads meet. The current direction is a chat-first Agent OS: conversation first, then planning, LangGraph-style workflow orchestration, capability routing, OSS kernels, skills, memory, proof, and return back to conversation.
-
-GO2 Agent Lab is the next research step. I bought Unitree GO2 Air hardware so embodied AI does not stay as a slide deck or diagram-only idea.
-
-```text
-Business
-  ->
-WorldPeace DAO
-  ->
-C-Chain
-  ->
-Immune RPC Gate
-  ->
-TRACE ProofFeed
-  ->
-TRACE AI Platform
-  ->
-GO2 Agent Lab
-```
-
-## Highlighted Projects
-
-### TRACE AI Platform
-
-Chat-first AI Agent OS and runtime platform showcase.
-
-I use this project to explain how I think about AI products beyond a dashboard: conversation as the main interface, planning and runtime orchestration under the hood, existing OSS kernels where they are stronger than custom code, and proof / receipt layers for reviewability.
-
-- GitHub: https://github.com/0xChrisSKR/trace-ai-platform-showcase
-- Architecture: chat-first Agent OS direction documented in the repository
-- Screenshots: included in the repository assets
-
-### Immune RPC Gate
-
-Secure RPC gateway and infrastructure reliability architecture.
-
-This project defines Normal, Degraded, and OFF modes for RPC-dependent systems. It focuses on read-only boundaries, health checks, failover behavior, and clear failure states.
-
-- GitHub: https://github.com/0xChrisSKR/immune-rpc-gate
-- Architecture: included in the repository docs
-- Note: evaluated as a potential patent direction; I do not claim a filed or granted patent here
-
-### TRACE ProofFeed
-
-Verifiable agent reasoning project from the Colosseum Agent Hackathon.
-
-TRACE ProofFeed turns an AI agent artifact into a public verification flow: Canonical JSON -> SHA-256 -> Solana Devnet Memo -> Verify API. It does not prove the AI is correct; it proves whether the artifact changed after publication.
-
-- Demo: https://trace-prooffeed.vercel.app/
-- GitHub: https://github.com/TRACE-CChain-Labs/trace-prooffeed-solana-agent
-- Verify API: https://trace-prooffeed.vercel.app/api/public/verify/demo-001
-- Official Leaderboard: https://colosseum.com/agent-hackathon/leaderboard
-- Ranked #95 on the public Colosseum Agent Hackathon leaderboard.
-
-### GO2 Agent Lab
-
-Embodied AI research log using personally acquired Unitree GO2 Air hardware.
-
-This is early research. The repo tracks hardware notes, ROS2 learning, milestones, and a future direction for AI Agent workflows with physical systems.
-
-- GitHub: https://github.com/0xChrisSKR/go2-agent-lab
-- Status: research / roadmap
-- Boundary: no completed ROS2 integration, autonomous navigation, or shipped robotics product is claimed
-
-### WorldPeace DAO
-
-On-chain charity DApp and governance prototype.
-
-This is the earliest public product in my portfolio lineage. It combines WorldPeace Wallet, DAO Governance, Treasury, Charity DEX, Guild, Chat, Whitepaper, and Unity WebGL game entry.
-
-- Demo: https://dao.worldpeace-bnb.org/
-- GitHub: https://github.com/0xChrisSKR/worldpeace-dao-showcase
-- Screenshots: included in the repository assets
-- Note: prototype only; no TVL, donation volume, investment return, or active DAO userbase is claimed
-
-### C-Chain
-
-AI-oriented blockchain infrastructure prototype.
-
-C-Chain is my infrastructure direction behind later TRACE work. It covers private PoA chain planning, RPC gateway concepts, proof / receipt concepts, state handling, explorer direction, health checks, and private-network architecture thinking.
-
-- GitHub: https://github.com/0xChrisSKR/cchain-system-showcase
-- Architecture: included in the repository docs
-- Note: private / experimental infrastructure, not a public chain at scale
-
-## Project Links
-
-- TRACE AI Platform: https://github.com/0xChrisSKR/trace-ai-platform-showcase
-- TRACE ProofFeed: https://github.com/TRACE-CChain-Labs/trace-prooffeed-solana-agent
-- GO2 Agent Lab: https://github.com/0xChrisSKR/go2-agent-lab
-- Immune RPC Gate: https://github.com/0xChrisSKR/immune-rpc-gate
-- C-Chain: https://github.com/0xChrisSKR/cchain-system-showcase
-- WorldPeace DAO: https://github.com/0xChrisSKR/worldpeace-dao-showcase
-
-## Public Artifacts
-
-- GitHub portfolio: https://github.com/0xChrisSKR
-- TRACE ProofFeed demo: https://trace-prooffeed.vercel.app/
-- TRACE ProofFeed official leaderboard: https://colosseum.com/agent-hackathon/leaderboard
-- WorldPeace DAO demo: https://dao.worldpeace-bnb.org/
-- GO2 Agent Lab research log: https://github.com/0xChrisSKR/go2-agent-lab
-
-## Current Research
-
-I am currently focused on five areas:
-
-- AI Runtime: how agents keep state, execute workflows, and remain reviewable.
-- Embodied AI: how software agents may connect with physical systems and robotics workflows.
-- GO2 Robotics: early research using owned hardware, not a shipped robotics product.
-- UAV / Edge AI: educational multirotor learning, UAV license preparation, and low-altitude system research direction.
-- AI Infrastructure: reliability, verification, deployment boundaries, and operator-facing tooling.
+GO2 and robotics remain a [research direction](https://github.com/0xChrisSKR/go2-agent-lab); I do not claim completed ROS2 integration or autonomous robot control.
 
 ## Contact
 
-- GitHub: https://github.com/0xChrisSKR
-- X: https://x.com/CChuang64210
-- Email: available upon request
+- [LinkedIn](https://www.linkedin.com/in/chris-chuang-ai/)
+- [GitHub](https://github.com/0xChrisSKR)
+- [X](https://x.com/CChuang64210)
