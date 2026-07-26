@@ -10,13 +10,11 @@ if (!fs.existsSync(readme)) {
 const text = fs.readFileSync(readme, 'utf8');
 const requiredLinks = [
   'https://github.com/0xChrisSKR/trace-ai-platform-showcase',
-  'https://github.com/0xChrisSKR/immune-rpc-gate',
   'https://github.com/0xChrisSKR/cchain-system-showcase',
   'https://github.com/0xChrisSKR/worldpeace-dao-showcase',
   'https://github.com/TRACE-CChain-Labs/trace-prooffeed-solana-agent',
-  'https://github.com/0xChrisSKR/go2-agent-lab',
-  'https://colosseum.com/agent-hackathon/leaderboard',
-  'https://x.com/CChuang64210'
+  'https://www.linkedin.com/in/chris-chuang-ai/',
+  'https://trace-prooffeed.vercel.app/'
 ];
 
 const requiredDocs = [
